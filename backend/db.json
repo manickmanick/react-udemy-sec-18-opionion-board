@@ -1,0 +1,32 @@
+{
+  "opinions": [
+    {
+      "id": 1779802435259,
+      "votes": 1,
+      "userName": "perumal",
+      "title": "java",
+      "body": "i learned java"
+    },
+    {
+      "id": 1779801406796,
+      "votes": 2,
+      "userName": "manick",
+      "title": "React forms learning",
+      "body": "i have learned all approaches"
+    },
+    {
+      "id": 1,
+      "userName": "Maximilian Schwarzmüller",
+      "title": "Do yourself a favor and learn React!",
+      "body": "React is an amazing JavaScript library!\n\nDespite all it's shortcomings.",
+      "votes": 1
+    },
+    {
+      "id": 2,
+      "userName": "Maximilian Schwarzmüller",
+      "title": "React has more depth than you might first think!",
+      "body": "React is a great library to learn, but it's not just about the basics. Dive deeper!\nFor example with this course!",
+      "votes": 0
+    }
+  ]
+}
